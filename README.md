@@ -30,9 +30,5 @@ python3 app.py                   # http://localhost:8000
 
 - Consolidated on 2026-11-30. The original per-lab repositories were deleted after the
   migration, so this repo is the only copy.
-- Lab 07 and Lab 09 were imported on 2026-12-31 from
-  [`codesbyahmad/intro-to-ai-lab-works`](https://github.com/codesbyahmad/intro-to-ai-lab-works)
-  (MIT License, © Ahmad Sheraz). Their original commits, authors and dates are preserved,
-  and a copy of the license sits in each lab folder.
 - Generated `.gitattributes` files and a stray Colab sample-data README were omitted
   during the migration.
