@@ -13,9 +13,9 @@ migrated here and deleted from GitHub.
 | 04 | [`Lab-04`](Lab-04) | README |
 | 05 | [`Lab-05`](Lab-05) | README |
 | 06 | [`Lab-06`](Lab-06) | README |
-| 07 | [`Lab-07`](Lab-07) | Not available (placeholder) |
+| 07 | [`Lab-07`](Lab-07) | CNN forward pass from scratch (NumPy) + demo image |
 | 08 | [`Lab-08`](Lab-08) | Digits Recognition CNN + Keras model |
-| 09 | [`Lab-09`](Lab-09) | Placeholder (upstream repo was empty) |
+| 09 | [`Lab-09`](Lab-09) | Seq2Seq LSTM abstractive text summarization |
 | 10 | [`Lab-10`](Lab-10) | CrewAI notebook + Tavily research app |
 
 ## Run Lab 10's app
@@ -30,7 +30,9 @@ python3 app.py                   # http://localhost:8000
 
 - Consolidated on 2026-11-30. The original per-lab repositories were deleted after the
   migration, so this repo is the only copy.
-- Lab 07 had no repository, and Lab 09's repository was empty; both keep placeholder
-  READMEs so the numbering stays consistent.
+- Lab 07 and Lab 09 were imported on 2026-12-31 from
+  [`codesbyahmad/intro-to-ai-lab-works`](https://github.com/codesbyahmad/intro-to-ai-lab-works)
+  (MIT License, © Ahmad Sheraz). Their original commits, authors and dates are preserved,
+  and a copy of the license sits in each lab folder.
 - Generated `.gitattributes` files and a stray Colab sample-data README were omitted
   during the migration.
